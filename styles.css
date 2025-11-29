@@ -1,0 +1,212 @@
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #f5f6f8;
+    color: #333;
+}
+
+/* ===========================
+   ENCABEZADO PRINCIPAL
+=========================== */
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1f3a60; /* Azul profesional oscuro */
+    padding: 20px 40px;
+    color: white;
+}
+
+.top-header .logo {
+    width: 80px;
+    height: 80px;
+    margin-right: 20px;
+}
+
+.top-header h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0;
+    flex: 1;
+}
+
+.top-header .top-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: white;
+    background-color: #2e5a9f;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.top-nav a:hover {
+    background-color: #1f3a60;
+}
+
+/* ===========================
+   LAYOUT PRINCIPAL
+=========================== */
+.layout {
+    display: grid;
+    grid-template-columns: 70% 28%;
+    gap: 2%;
+    padding: 30px 40px;
+}
+
+/* ===========================
+   COLUMNA IZQUIERDA
+=========================== */
+.left-section {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 25px;
+}
+
+.sec-header {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #1f3a60;
+    border-bottom: 2px solid #2e5a9f;
+    padding-bottom: 10px;
+}
+
+.article {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border-left: 4px solid #2e5a9f;
+}
+
+.art-header {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #1f3a60;
+}
+
+.p-large {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* ===========================
+   COLUMNA DERECHA
+=========================== */
+.right-section {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.right-header {
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 1.2em;
+    color: #1f3a60;
+}
+
+.right-nav ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.right-nav li {
+    margin-bottom: 12px;
+}
+
+.right-nav a {
+    text-decoration: none;
+    background-color: #2e5a9f;
+    padding: 10px;
+    border-radius: 6px;
+    display: block;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.right-nav a:hover {
+    background-color: #1f3a60;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.main-footer {
+    background: #1f3a60;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+/* ===========================
+   SUBTEMAS (Botones y contenido)
+=========================== */
+.subtopic-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.subtopic-btn {
+    background-color: #2e5a9f;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.subtopic-btn:hover {
+    background-color: #1f3a60;
+    transform: translateY(-2px);
+}
+
+.subtopic-content {
+    display: none;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #2e5a9f;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.subtopic-content h3 {
+    text-align: center;
+    margin-bottom: 12px;
+    color: #1f3a60;
+}
+
+.subtopic-content ul {
+    list-style: disc inside;
+    padding-left: 0;
+}
+
+.sub-desc {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 12px;
+}
